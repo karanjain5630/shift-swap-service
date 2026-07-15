@@ -24,7 +24,7 @@ The project demonstrates a clean layered architecture, transaction management, v
 
 # Technology Stack
 
-* Java 21
+* Java
 * Spring Boot
 * Spring Data JPA
 * H2 Database
